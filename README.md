@@ -1,6 +1,6 @@
 # Introduction to JAX: JIT, Autodiff and the Compiler Stack
 
-Public repository for the *Introduction to JAX: JIT, Autodiff and the Compiler Stack* course.
+Public repository for the [*Introduction to JAX: JIT, Autodiff and the Compiler Stack*](https://www.udemy.com/course/introduction-to-jax-jit-autodiff-and-the-compiler-stack/) course on Udemy.
 
 **Instructor:** Pietropaolo Frisoni. Computational Scientist, Quantum Software Engineer.
 
